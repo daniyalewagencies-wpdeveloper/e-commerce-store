@@ -1,0 +1,257 @@
+
+> e-commerce-store@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 8s
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 38.7s (2478 modules)
+ ✓ Compiled in 3.7s (1245 modules)
+ ✓ Compiled in 927ms (1231 modules)
+ GET /admin 200 in 240ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /admin 200 in 102ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.8s (2536 modules)
+ GET /admin 200 in 1808ms
+ GET /admin 200 in 163ms
+ ○ Compiling /admin/products ...
+ ✓ Compiled /admin/products in 2.6s (2560 modules)
+ GET /admin/products 200 in 3426ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 2.8s (2031 modules)
+ GET / 200 in 4257ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET / 200 in 126ms
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 665ms (1273 modules)
+ GET /admin 200 in 1348ms
+ ○ Compiling /admin/spin-wheel ...
+ ✓ Compiled /admin/spin-wheel in 2.3s (2573 modules)
+ ✓ Compiled in 2.7s (2573 modules)
+ ✓ Compiled in 1746ms (2573 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /admin/spin-wheel 200 in 567ms
+ GET /admin/spin-wheel 200 in 78ms
+ GET / 200 in 662ms
+   Reload env: .env
+ ✓ Compiled in 6.3s (2559 modules)
+ GET /admin 200 in 840ms
+ GET / 200 in 190ms
+   Reload env: .env
+   Reload env: .env
+ ✓ Compiled in 4.8s (2559 modules)
+   Reload env: .env
+ ✓ Compiled in 1099ms (2559 modules)
+   Reload env: .env
+ ✓ Compiled in 826ms (2559 modules)
+   Reload env: .env
+ ✓ Compiled in 871ms (2559 modules)
+   Reload env: .env
+ ✓ Compiled in 3.5s (2559 modules)
+   Reload env: .env
+ ✓ Compiled in 1817ms (2559 modules)
+ GET / 200 in 481ms
+   Reload env: .env
+ ✓ Compiled in 1675ms (2559 modules)
+   Reload env: .env
+ ✓ Compiled in 5.1s (2559 modules)
+ GET / 200 in 2193ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+   Reload env: .env
+   Reload env: .env
+ ✓ Compiled in 6.6s (2573 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET / 200 in 534ms
+ GET / 200 in 200ms
+ ○ Compiling /account ...
+ ✓ Compiled /account in 3.7s (2585 modules)
+ ○ Compiling /account/auth ...
+ ✓ Compiled /account/auth in 2.9s (2581 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ○ Compiling /api/auth/signup ...
+ ✓ Compiled /api/auth/signup in 2.6s (1367 modules)
+Signup admin.createUser error: fetch failed AuthRetryableFetchError: fetch failed
+    at _handleRequest (webpack-internal:///(rsc)/./node_modules/@supabase/auth-js/dist/module/lib/fetch.js:131:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _request (webpack-internal:///(rsc)/./node_modules/@supabase/auth-js/dist/module/lib/fetch.js:114:18)
+    at async GoTrueAdminApi.createUser (webpack-internal:///(rsc)/./node_modules/@supabase/auth-js/dist/module/GoTrueAdminApi.js:399:20)
+    at async POST (webpack-internal:///(rsc)/./app/api/auth/signup/route.ts:46:35)
+    at async C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57228
+    at async eT.execute (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46851)
+    at async eT.handle (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58760)
+    at async doRender (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  __isAuthError: true,
+  status: 0,
+  code: undefined
+}
+ POST /api/auth/signup 400 in 3225ms
+ ✓ Compiled in 5.7s (2667 modules)
+ ✓ Compiled in 5.5s (2667 modules)
+ GET /account/auth 200 in 570ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ✓ Compiled in 3.8s (2595 modules)
+ ✓ Compiled in 4.5s (2595 modules)
+ ✓ Compiled in 2s (2595 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /account/auth 200 in 375ms
+ ○ Compiling /api/auth/signup ...
+ ✓ Compiled /api/auth/signup in 592ms (1367 modules)
+Signup admin.createUser error: fetch failed AuthRetryableFetchError: fetch failed
+    at _handleRequest (webpack-internal:///(rsc)/./node_modules/@supabase/auth-js/dist/module/lib/fetch.js:131:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _request (webpack-internal:///(rsc)/./node_modules/@supabase/auth-js/dist/module/lib/fetch.js:114:18)
+    at async GoTrueAdminApi.createUser (webpack-internal:///(rsc)/./node_modules/@supabase/auth-js/dist/module/GoTrueAdminApi.js:399:20)
+    at async POST (webpack-internal:///(rsc)/./app/api/auth/signup/route.ts:46:35)
+    at async C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57228
+    at async eT.execute (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46851)
+    at async eT.handle (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58760)
+    at async doRender (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\LENOVO\Desktop\E-Commerce Store\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  __isAuthError: true,
+  status: 0,
+  code: undefined
+}
+ POST /api/auth/signup 400 in 1151ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ✓ Compiled in 3.8s (2595 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /account/auth 200 in 306ms
+ GET /account/auth 200 in 137ms
+ GET /account/auth 200 in 406ms
+ GET /account/auth 200 in 143ms
+ GET /account/auth 200 in 159ms
+ GET /account/auth 200 in 195ms
+ GET /account/auth 200 in 136ms
+ GET /account/auth 200 in 166ms
+ GET /account/auth 200 in 130ms
+ GET /account/auth 200 in 144ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 7.6s (2598 modules)
+ GET /account/admin 404 in 8002ms
+ GET /admin 200 in 701ms
+ ○ Compiling /admin/coupons ...
+ ✓ Compiled /admin/coupons in 2.2s (2606 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET / 200 in 2575ms
+ GET /admin/customers 404 in 90ms
+ GET /admin/coupons 200 in 201ms
+ ○ Compiling /admin/products ...
+ ✓ Compiled /admin/products in 2s (810 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ○ Compiling /admin/media ...
+ ✓ Compiled /admin/media in 4.1s (2115 modules)
+ ✓ Compiled in 2.7s (1306 modules)
+ ○ Compiling /products/[slug] ...
+ ✓ Compiled /products/[slug] in 2.2s (2124 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /products/iqbal-signature-attar-8ml-9ffa4573 200 in 498ms
+ ○ Compiling /checkout ...
+ ✓ Compiled /checkout in 17.1s (2130 modules)
+ ○ Compiling /cart ...
+ ✓ Compiled /cart in 4.3s (2138 modules)
+ ○ Compiling /products ...
+ ✓ Compiled /products in 1681ms (2148 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ✓ Compiled in 8.5s (2132 modules)
+ ✓ Compiled in 4.8s (2132 modules)
+ GET /products/hustle-22-2faea28c 200 in 8566ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ○ Compiling /account ...
+ ✓ Compiled /account in 955ms (813 modules)
+ ○ Compiling /account/auth ...
+ ✓ Compiled /account/auth in 1617ms (819 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /account 200 in 592ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1564ms (809 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /account 200 in 361ms
+ ○ Compiling /account/wishlist ...
+ ✓ Compiled /account/wishlist in 4.9s (2125 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ○ Compiling /search ...
+ ✓ Compiled /search in 4.3s (2117 modules)
+ ○ Compiling /products/[slug] ...
+ ✓ Compiled /products/[slug] in 1769ms (806 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 16.2s (1311 modules)
+ GET /admin 200 in 17388ms
+ ○ Compiling /admin/products ...
+ ✓ Compiled /admin/products in 1996ms (1314 modules)
+ GET /admin/products 200 in 2417ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ ○ Compiling /account/auth ...
+ ✓ Compiled /account/auth in 4.4s (798 modules)
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 3s (1304 modules)
+ GET /admin 200 in 4395ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /admin/media in 6.9s (2646 modules)
+ ✓ Compiled / in 1ms (1311 modules)
+ ✓ Compiled in 2.5s (2653 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /admin/seo 404 in 1234ms
+ GET /admin 200 in 433ms
+ GET /admin 200 in 1200ms
+ ○ Compiling /admin/orders ...
+ ✓ Compiled /admin/spin-wheel in 25.2s (2656 modules)
+ GET / 200 in 10944ms
+ ○ Compiling /admin/products ...
+ ✓ Compiled /admin/products in 2.6s (1324 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+ GET /admin/products 200 in 5403ms
+ GET / 200 in 3934ms
+ ○ Compiling /admin/navigation ...
+ ✓ Compiled /checkout in 72s (2161 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
